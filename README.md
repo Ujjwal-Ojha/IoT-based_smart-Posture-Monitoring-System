@@ -68,4 +68,112 @@ The posture classification is based on the project's implemented angular thresho
 
 ## 🔌 System Architecture
 
-**MPU6050 Sensor → ESP32 Microcontroller → Posture
+**MPU6050 Sensor → ESP32 Microcontroller → Posture Detection → Buzzer Alert**
+
+The ESP32 also transmits the processed posture information through Wi-Fi to ThingSpeak and the web monitoring interface.
+
+## 📊 Results and Observations
+
+The developed system was tested under different body orientations to evaluate its posture detection functionality.
+
+Some observed pitch angle readings include:
+
+| Measured Angle | Interpretation |
+|---|---|
+| 74.8° | Correct sitting posture |
+| 57.2° | Incorrect sitting posture |
+| 53.1° | Incorrect sitting posture |
+| 38.1° | Significant forward bending |
+| 5.6° | Extreme forward bending |
+
+### One-Hour Posture Analysis
+
+During a one-hour observation period:
+
+- Total samples collected: 19
+- Samples in good posture zone: 7
+- Good posture percentage: Approximately 37%
+- Incorrect posture percentage: Approximately 63%
+
+These observations demonstrate the system's ability to monitor posture variations and maintain a historical record of posture behaviour.
+
+## 📷 Project Demonstration
+
+### Hardware Implementation
+<!-- Add hardware setup photograph here -->
+
+### Circuit Diagram
+<!-- Add circuit diagram here -->
+
+### Web Application Dashboard
+<!-- Add web dashboard screenshot here -->
+
+### ThingSpeak Cloud Dashboard
+<!-- Add ThingSpeak dashboard screenshot here -->
+
+## 📁 Repository Structure
+
+```text
+iot-smart-posture-monitoring-system/
+│
+├── Code/
+│   ├── README.md
+│   └── posture_monitoring.ino
+│
+├── Circuit_Diagram/
+│   ├── README.md
+│   └── circuit_diagram.png
+│
+├── Images/
+│   ├── README.md
+│   ├── hardware_setup.jpg
+│   ├── web_dashboard.png
+│   └── thingspeak_dashboard.png
+│
+├── Documentation/
+│   ├── README.md
+│   └── project_report.pdf
+│
+└── README.md
+```
+
+## 🚀 Future Scope
+
+- Integration of Artificial Intelligence and Machine Learning for advanced posture analysis.
+- Improved motion tracking using advanced 9-axis IMU sensors.
+- Long-term cloud-based posture analytics and personalized feedback.
+- Development of a dedicated mobile application.
+- Integration of gesture and movement recognition.
+- Enhanced wireless communication and remote monitoring capabilities.
+
+## 🌍 Applications
+
+- Personal posture monitoring.
+- Educational institutions and student study environments.
+- Office ergonomics and workplace wellness.
+- Wearable healthcare support systems.
+- Motion tracking and orientation monitoring applications.
+
+## 👥 Project Team
+
+**Developed by:**
+
+- Riya Mangal
+- Siddharth Garg
+- Ujjwal Ojha
+
+**Project Supervisor:** Dr. Rohit Tripathi
+
+**Department:** Electronics Engineering (Specialization in IoT)
+
+**Institution:** J. C. Bose University of Science and Technology, YMCA, Faridabad.
+
+## 📚 Project Documentation
+
+The detailed project report, including the system setup, circuit diagram, component descriptions, flowchart, experimental results, and references, is available in the `Documentation` folder.
+
+## 📌 Project Status
+
+**Status: Completed**
+
+This project demonstrates the integration of embedded systems, motion sensing, wireless communication, and cloud-based monitoring to develop a practical IoT-based posture awareness solution.
